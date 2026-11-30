@@ -59,7 +59,8 @@ Só a pasta `site/` vai ao ar. Toda mudança passa por branch `NNN-descricao` e 
 
 ## Restrições técnicas
 
-- Bootstrap 5.3 e Bootstrap Icons via CDN com SRI (`integrity` + `crossorigin`); fontes Barlow / Barlow Semi Condensed.
+- Bootstrap 5.3 via CDN com SRI (`integrity` + `crossorigin`); fontes Barlow / Barlow Semi Condensed.
+- Ícones: Bootstrap Icons embutidos como `<symbol>` SVG no início do `<body>` (sem fonte de ícones nem CSS externo), usados com `<svg class="bi" aria-hidden="true"><use href="#i-nome"></use></svg>`.
 - Identidade visual centralizada em `site/css/styles.css` (variáveis `--pa-*` e sobrescritas `--bs-*`).
 - Hospedagem GitHub Pages, domínio `institutoproativo.com.br` (DNS no Registro.br).
 - Navegadores-alvo: duas últimas versões de Chrome, Safari iOS, Firefox, Edge e Samsung Internet.

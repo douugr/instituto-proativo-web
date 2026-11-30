@@ -14,7 +14,7 @@ Abordagem técnica: site estático em **HTML5 + CSS + Bootstrap 5.3** (CDN com S
 
 **Language/Version**: HTML5, CSS3 (custom properties), JavaScript ES2020 (mínimo, opcional)
 
-**Primary Dependencies**: Bootstrap 5.3.x (CSS + bundle JS) e Bootstrap Icons 1.11.x via jsDelivr com SRI; Google Fonts (Barlow, Barlow Semi Condensed); GoatCounter (estatística sem cookies)
+**Primary Dependencies**: Bootstrap 5.3.x (CSS + bundle JS) via jsDelivr com SRI; ícones do Bootstrap Icons embutidos como SVG no HTML (desde a 006; antes, fonte via CDN); Google Fonts (Barlow, Barlow Semi Condensed); GoatCounter (estatística sem cookies)
 
 **Storage**: N/A (conteúdo estático no HTML; nenhum dado de visitante armazenado)
 
