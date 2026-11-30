@@ -6,20 +6,12 @@
     <title>Página não encontrada – Instituto Pró-Ativo</title>
     <meta name="robots" content="noindex">
     <meta name="theme-color" content="#0F2350">
-    <script>
-      // Funciona tanto no domínio próprio (raiz "/") quanto no endereço padrão do GitHub Pages (subpasta do repositório)
-      (function () {
-        var base = document.createElement("base");
-        base.href = /\.github\.io$/.test(location.hostname) ? "/instituto-proativo-web/" : "/";
-        document.head.appendChild(base);
-      })();
-    </script>
+    <!-- O GitHub Pages usa esta página para qualquer endereço inexistente (inclusive /en/... e /es/...): caminhos relativos à raiz do site -->
+    <base href="/">
     <link rel="icon" href="favicon.ico" sizes="48x48">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Fontes carregadas sem bloquear a primeira exibição (sem JavaScript, o <noscript> carrega normalmente) -->
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap"></noscript>
+    <!-- Fontes servidas pelo próprio site; as duas da primeira tela são pedidas logo no início -->
+    <link rel="preload" href="fonts/barlow-semi-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="vendor/bootstrap-5.3.8/bootstrap.min.css">
     <link rel="stylesheet" href="css/styles.css">
   </head>
@@ -41,7 +33,7 @@
       // O GitHub Pages usa este mesmo arquivo para qualquer endereço inexistente.
       // Se o endereço estiver em /en/ ou /es/, mostra a mensagem nesse idioma.
       (function () {
-        var m = location.pathname.match(/^(?:\/instituto-proativo-web)?\/(en|es)(\/|$)/);
+        var m = location.pathname.match(/^\/(en|es)(\/|$)/);
         if (!m) return;
         var t = {
           en: { lang: "en", title: "Page not found – Instituto Pró-Ativo", h1: "Page not found", p: "The address you were looking for doesn't exist or has moved.", btn: "Back to home", href: "en/" },

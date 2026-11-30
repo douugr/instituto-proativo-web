@@ -35,11 +35,9 @@
     <link rel="manifest" href="site.webmanifest">
 
     <!-- Fontes e Bootstrap -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Fontes carregadas sem bloquear a primeira exibição (sem JavaScript, o <noscript> carrega normalmente) -->
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap"></noscript>
+    <!-- Fontes servidas pelo próprio site; as duas da primeira tela são pedidas logo no início -->
+    <link rel="preload" href="fonts/barlow-semi-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="vendor/bootstrap-5.3.8/bootstrap.min.css">
     <link rel="stylesheet" href="css/styles.css">
 

@@ -18,7 +18,7 @@ O CI roda `python3 .github/scripts/check-i18n.py`, que falha se as três página
 
 ### Detalhes técnicos das páginas traduzidas
 
-- Ficam em subpastas, então todo caminho local leva `../` (`../assets/...`, `../css/styles.css`, `../js/main.js`, `../vendor/...`, `../favicon.ico`, `../site.webmanifest`). Âncoras (`#secao`) e IDs **não** são traduzidos: são iguais nas três páginas.
+- Ficam em subpastas, então todo caminho local leva `../` (`../assets/...`, `../css/styles.css`, `../js/main.js`, `../vendor/...`, `../fonts/...`, `../favicon.ico`, `../site.webmanifest`). Âncoras (`#secao`) e IDs **não** são traduzidos: são iguais nas três páginas.
 - Eventos do GoatCounter levam sufixo do idioma: `data-goatcounter-click="whatsapp-hero"` (pt), `whatsapp-hero-en`, `whatsapp-hero-es`.
 - Mensagem pronta do WhatsApp (`?text=`) e assunto do e-mail (`?subject=`) são traduzidos e codificados para URL.
 - Telefone exibido: `(14) 99681-6005` em português; `+55 14 99681-6005` em inglês e espanhol.

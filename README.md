@@ -13,6 +13,7 @@ site/                 # tudo o que vai ao ar (raiz do GitHub Pages)
   es/index.html       # versão em espanhol (América Latina)
   css/styles.css      # identidade visual (cores, fontes, componentes)
   vendor/             # Bootstrap 5.3.8 (cópia oficial, servida pelo próprio site)
+  fonts/              # Barlow e Barlow Semi Condensed (WOFF2, só caracteres latinos; licença OFL)
   js/main.js          # ano no rodapé, fechamento do menu no celular e do seletor de idioma
   assets/brand/       # brasão, ícones, imagem de compartilhamento
   assets/img/         # fotos otimizadas (webp + jpg)

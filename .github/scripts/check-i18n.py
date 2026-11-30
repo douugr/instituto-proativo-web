@@ -67,7 +67,7 @@ for lang, (path, html_lang, prefix) in PAGES.items():
     if f'<html lang="{html_lang}">' not in html:
         fail(f'[{lang}] esperado <html lang="{html_lang}">')
     if prefix:
-        raw = re.findall(r'(?:src|srcset|href)="((?:assets|css|js|vendor)/[^"]*)"', html)
+        raw = re.findall(r'(?:src|srcset|href)="((?:assets|css|js|vendor|fonts)/[^"]*)"', html)
         if raw:
             fail(f"[{lang}] caminhos sem '../' (quebram na subpasta): {raw[:3]}")
     for hl in ("pt-BR", "en", "es-419", "x-default"):
