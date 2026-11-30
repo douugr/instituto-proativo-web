@@ -19,7 +19,7 @@ Origens:
 
 | Nome | Origem | Uso |
 |------|--------|-----|
-| `hero-aulao` | Drive `013.jpeg` | Fundo da abertura (aulão ao ar livre) |
+| `hero-aulao` | Drive `013.jpeg` | Fundo da abertura (aulão ao ar livre). Versões publicadas com desfoque leve e compressão alta (WebP q50 / JPEG q60), já que ficam sob a camada azul do hero — para regerar, partir do original do Drive |
 | `turma-represa` | Drive `005.jpeg`, tratada para remover uma pessoa sem ligação com o instituto — `fotos-ismaile/turma-represa-tratada.jpg` | Quem somos (foto da turma com professores) |
 | `historia-professores` | Sensei Ismaile (WhatsApp) — `fotos-ismaile/professores-roda-criancas.jpg` | História |
 | `linhagem-seminario` | Joe `IMG_2952.HEIC` (recorte 4:3) | História — linhagem |
