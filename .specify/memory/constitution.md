@@ -1,6 +1,7 @@
 <!--
 Sync Impact Report
-- Versão: (template) → 1.0.0 — primeira ratificação
+- Versão: 1.0.0 → 1.1.0 — Restrições técnicas: Bootstrap servido pelo próprio site (antes CDN) e fontes sem bloquear a renderização
+- Anterior: (template) → 1.0.0 — primeira ratificação
 - Princípios definidos: I. Simplicidade; II. Três idiomas sempre juntos; III. Acessibilidade e mobile-first;
   IV. Privacidade (LGPD); V. Desempenho; VI. Conteúdo fiel e sem cotas; VII. Publicação segura
 - Seções adicionadas: Restrições técnicas; Fluxo de trabalho; Governança
@@ -59,7 +60,8 @@ Só a pasta `site/` vai ao ar. Toda mudança passa por branch `NNN-descricao` e 
 
 ## Restrições técnicas
 
-- Bootstrap 5.3 via CDN com SRI (`integrity` + `crossorigin`); fontes Barlow / Barlow Semi Condensed.
+- Bootstrap 5.3.8 servido pelo próprio site, em `site/vendor/bootstrap-5.3.8/` (cópia sem alterações da distribuição oficial, com a licença MIT): evita uma conexão extra que atrasava a primeira exibição no celular. Para atualizar, trocar a pasta inteira por uma nova versão e ajustar os caminhos nas páginas.
+- Fontes Barlow / Barlow Semi Condensed pelo Google Fonts, carregadas sem bloquear a primeira exibição (`rel="preload"` + `<noscript>`).
 - Ícones: Bootstrap Icons embutidos como `<symbol>` SVG no início do `<body>` (sem fonte de ícones nem CSS externo), usados com `<svg class="bi" aria-hidden="true"><use href="#i-nome"></use></svg>`.
 - Identidade visual centralizada em `site/css/styles.css` (variáveis `--pa-*` e sobrescritas `--bs-*`).
 - Hospedagem GitHub Pages, domínio `institutoproativo.com.br` (DNS no Registro.br).
@@ -75,4 +77,4 @@ Só a pasta `site/` vai ao ar. Toda mudança passa por branch `NNN-descricao` e 
 
 Esta constituição prevalece sobre outras práticas do repositório. O "Constitution Check" de cada plano MUST verificar os princípios acima; violações só com justificativa no Complexity Tracking. Emendas são feitas por PR que altere este arquivo, com nova versão semântica (MAJOR: remove ou redefine princípio; MINOR: novo princípio ou seção; PATCH: redação) e atualização do Sync Impact Report.
 
-**Version**: 1.0.0 | **Ratified**: 2026-11-30 | **Last Amended**: 2026-11-30
+**Version**: 1.1.0 | **Ratified**: 2026-11-30 | **Last Amended**: 2026-11-30

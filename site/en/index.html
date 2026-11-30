@@ -36,11 +36,12 @@
     <link rel="manifest" href="../site.webmanifest">
 
     <!-- Fontes e Bootstrap -->
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Fontes carregadas sem bloquear a primeira exibição (sem JavaScript, o <noscript> carrega normalmente) -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap"></noscript>
+    <link rel="stylesheet" href="../vendor/bootstrap-5.3.8/bootstrap.min.css">
     <link rel="stylesheet" href="../css/styles.css">
 
 
@@ -215,8 +216,8 @@
             <div class="col-lg-6">
               <div class="section-photo">
                 <picture>
-                  <source type="image/webp" srcset="../assets/img/turma-represa-480.webp 480w, ../assets/img/turma-represa-720.webp 720w, ../assets/img/turma-represa-960.webp 960w, ../assets/img/turma-represa-1280.webp 1280w" sizes="(min-width: 992px) 540px, 100vw">
-                  <img src="../assets/img/turma-represa-960.jpg" srcset="../assets/img/turma-represa-480.jpg 480w, ../assets/img/turma-represa-720.jpg 720w, ../assets/img/turma-represa-960.jpg 960w, ../assets/img/turma-represa-1280.jpg 1280w" sizes="(min-width: 992px) 540px, 100vw" width="1280" height="851" alt="Project students in their gis gathered with instructors and volunteers at an outdoor open class by the reservoir" loading="lazy" decoding="async">
+                  <source type="image/webp" srcset="../assets/img/turma-represa-480.webp 480w, ../assets/img/turma-represa-720.webp 720w, ../assets/img/turma-represa-960.webp 960w, ../assets/img/turma-represa-1280.webp 1280w" sizes="(min-width: 992px) 540px, calc(100vw - 24px)">
+                  <img src="../assets/img/turma-represa-960.jpg" srcset="../assets/img/turma-represa-480.jpg 480w, ../assets/img/turma-represa-720.jpg 720w, ../assets/img/turma-represa-960.jpg 960w, ../assets/img/turma-represa-1280.jpg 1280w" sizes="(min-width: 992px) 540px, calc(100vw - 24px)" width="1280" height="851" alt="Project students in their gis gathered with instructors and volunteers at an outdoor open class by the reservoir" loading="lazy" decoding="async">
                 </picture>
               </div>
             </div>
@@ -261,14 +262,14 @@
             <div class="col-lg-5">
               <div class="section-photo mb-4">
                 <picture>
-                  <source type="image/webp" srcset="../assets/img/historia-professores-480.webp 480w, ../assets/img/historia-professores-720.webp 720w, ../assets/img/historia-professores-960.webp 960w" sizes="(min-width: 992px) 450px, 100vw">
-                  <img src="../assets/img/historia-professores-960.jpg" srcset="../assets/img/historia-professores-480.jpg 480w, ../assets/img/historia-professores-720.jpg 720w, ../assets/img/historia-professores-960.jpg 960w" sizes="(min-width: 992px) 450px, 100vw" width="960" height="540" alt="Project instructors with their arms around each other, seen from behind, the Jiu-Jitsu Para Todos logo on their gis, facing children sitting in a circle on the mat" loading="lazy" decoding="async">
+                  <source type="image/webp" srcset="../assets/img/historia-professores-480.webp 480w, ../assets/img/historia-professores-720.webp 720w, ../assets/img/historia-professores-960.webp 960w" sizes="(min-width: 992px) 450px, calc(100vw - 24px)">
+                  <img src="../assets/img/historia-professores-960.jpg" srcset="../assets/img/historia-professores-480.jpg 480w, ../assets/img/historia-professores-720.jpg 720w, ../assets/img/historia-professores-960.jpg 960w" sizes="(min-width: 992px) 450px, calc(100vw - 24px)" width="960" height="540" alt="Project instructors with their arms around each other, seen from behind, the Jiu-Jitsu Para Todos logo on their gis, facing children sitting in a circle on the mat" loading="lazy" decoding="async">
                 </picture>
               </div>
               <div class="lineage">
                 <picture>
-                  <source type="image/webp" srcset="../assets/img/linhagem-seminario-480.webp 480w, ../assets/img/linhagem-seminario-720.webp 720w, ../assets/img/linhagem-seminario-960.webp 960w" sizes="(min-width: 992px) 450px, 100vw">
-                  <img class="w-100" src="../assets/img/linhagem-seminario-960.jpg" srcset="../assets/img/linhagem-seminario-480.jpg 480w, ../assets/img/linhagem-seminario-720.jpg 720w, ../assets/img/linhagem-seminario-960.jpg 960w" sizes="(min-width: 992px) 450px, 100vw" width="960" height="720" alt="Black belts and coral belts gathered at the Team Moreira academy during a seminar and belt ceremony with Grandmaster Joe Moreira" loading="lazy" decoding="async">
+                  <source type="image/webp" srcset="../assets/img/linhagem-seminario-480.webp 480w, ../assets/img/linhagem-seminario-720.webp 720w, ../assets/img/linhagem-seminario-960.webp 960w" sizes="(min-width: 992px) 450px, calc(100vw - 24px)">
+                  <img class="w-100" src="../assets/img/linhagem-seminario-960.jpg" srcset="../assets/img/linhagem-seminario-480.jpg 480w, ../assets/img/linhagem-seminario-720.jpg 720w, ../assets/img/linhagem-seminario-960.jpg 960w" sizes="(min-width: 992px) 450px, calc(100vw - 24px)" width="960" height="720" alt="Black belts and coral belts gathered at the Team Moreira academy during a seminar and belt ceremony with Grandmaster Joe Moreira" loading="lazy" decoding="async">
                 </picture>
                 <div class="p-4">
                   <h3>Lineage and tradition</h3>
@@ -374,15 +375,15 @@
             <div class="col-md-6">
               <div class="section-photo">
                 <picture>
-                  <source type="image/webp" srcset="../assets/img/aula-instrutores-480.webp 480w, ../assets/img/aula-instrutores-960.webp 960w" sizes="(min-width: 768px) 50vw, 100vw">
-                  <img src="../assets/img/aula-instrutores-960.jpg" srcset="../assets/img/aula-instrutores-480.jpg 480w, ../assets/img/aula-instrutores-960.jpg 960w" sizes="(min-width: 768px) 50vw, 100vw" width="960" height="720" alt="Black-belt instructors coaching children in gis during an outdoor class on the mat" loading="lazy" decoding="async">
+                  <source type="image/webp" srcset="../assets/img/aula-instrutores-480.webp 480w, ../assets/img/aula-instrutores-960.webp 960w" sizes="(min-width: 768px) 50vw, calc(100vw - 24px)">
+                  <img src="../assets/img/aula-instrutores-960.jpg" srcset="../assets/img/aula-instrutores-480.jpg 480w, ../assets/img/aula-instrutores-960.jpg 960w" sizes="(min-width: 768px) 50vw, calc(100vw - 24px)" width="960" height="720" alt="Black-belt instructors coaching children in gis during an outdoor class on the mat" loading="lazy" decoding="async">
                 </picture>
               </div>
             </div>
             <div class="col-md-6">
               <div class="section-photo">
                 <picture>
-                  <source type="image/webp" srcset="../assets/img/escola-criancas-480.webp" sizes="(min-width: 768px) 50vw, 100vw">
+                  <source type="image/webp" srcset="../assets/img/escola-criancas-480.webp" sizes="(min-width: 768px) 50vw, calc(100vw - 24px)">
                   <img src="../assets/img/escola-criancas-480.jpg" width="480" height="640" alt="Young children in school uniforms running on the red mat during a trial class at a partner school" loading="lazy" decoding="async" style="aspect-ratio: 4 / 3;">
                 </picture>
               </div>
@@ -447,8 +448,8 @@
             <div class="col-lg-5">
               <div class="section-photo mb-4">
                 <picture>
-                  <source type="image/webp" srcset="../assets/img/graduacao-faixa-480.webp 480w, ../assets/img/graduacao-faixa-551.webp 551w" sizes="(min-width: 992px) 450px, 100vw">
-                  <img src="../assets/img/graduacao-faixa-551.jpg" srcset="../assets/img/graduacao-faixa-480.jpg 480w, ../assets/img/graduacao-faixa-551.jpg 551w" sizes="(min-width: 992px) 450px, 100vw" width="551" height="1224" alt="Instructor tying the belt on a young student's gi during a belt promotion" loading="lazy" decoding="async" style="aspect-ratio: 3 / 4;">
+                  <source type="image/webp" srcset="../assets/img/graduacao-faixa-480.webp 480w, ../assets/img/graduacao-faixa-551.webp 551w" sizes="(min-width: 992px) 450px, calc(100vw - 24px)">
+                  <img src="../assets/img/graduacao-faixa-551.jpg" srcset="../assets/img/graduacao-faixa-480.jpg 480w, ../assets/img/graduacao-faixa-551.jpg 551w" sizes="(min-width: 992px) 450px, calc(100vw - 24px)" width="551" height="1224" alt="Instructor tying the belt on a young student's gi during a belt promotion" loading="lazy" decoding="async" style="aspect-ratio: 3 / 4;">
                 </picture>
               </div>
             </div>
@@ -471,8 +472,8 @@
               <div class="col-lg-3">
                 <div class="section-photo">
                   <picture>
-                    <source type="image/webp" srcset="../assets/img/podio-mundial-480.webp 480w, ../assets/img/podio-mundial-512.webp 512w" sizes="(min-width: 992px) 280px, 100vw">
-                    <img src="../assets/img/podio-mundial-512.jpg" srcset="../assets/img/podio-mundial-480.jpg 480w, ../assets/img/podio-mundial-512.jpg 512w" sizes="(min-width: 992px) 280px, 100vw" width="512" height="384" alt="Project athletes on the podium at a jiu-jitsu tournament, wearing medals" loading="lazy" decoding="async">
+                    <source type="image/webp" srcset="../assets/img/podio-mundial-480.webp 480w, ../assets/img/podio-mundial-512.webp 512w" sizes="(min-width: 992px) 280px, calc(100vw - 24px)">
+                    <img src="../assets/img/podio-mundial-512.jpg" srcset="../assets/img/podio-mundial-480.jpg 480w, ../assets/img/podio-mundial-512.jpg 512w" sizes="(min-width: 992px) 280px, calc(100vw - 24px)" width="512" height="384" alt="Project athletes on the podium at a jiu-jitsu tournament, wearing medals" loading="lazy" decoding="async">
                   </picture>
                 </div>
               </div>
@@ -492,43 +493,43 @@
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
             <figure class="col gallery-item mb-0">
               <picture>
-                <source type="image/webp" srcset="../assets/img/galeria-aerea-480.webp 480w, ../assets/img/galeria-aerea-960.webp 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, 100vw">
-                <img src="../assets/img/galeria-aerea-960.jpg" srcset="../assets/img/galeria-aerea-480.jpg 480w, ../assets/img/galeria-aerea-960.jpg 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, 100vw" width="960" height="720" alt="Aerial view of an open class on a deck by the reservoir" loading="lazy" decoding="async">
+                <source type="image/webp" srcset="../assets/img/galeria-aerea-480.webp 480w, ../assets/img/galeria-aerea-960.webp 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, calc(100vw - 24px)">
+                <img src="../assets/img/galeria-aerea-960.jpg" srcset="../assets/img/galeria-aerea-480.jpg 480w, ../assets/img/galeria-aerea-960.jpg 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, calc(100vw - 24px)" width="960" height="720" alt="Aerial view of an open class on a deck by the reservoir" loading="lazy" decoding="async">
               </picture>
               <figcaption>Open class for the community</figcaption>
             </figure>
             <figure class="col gallery-item mb-0">
               <picture>
-                <source type="image/webp" srcset="../assets/img/galeria-aluno-azul-480.webp 480w, ../assets/img/galeria-aluno-azul-720.webp 720w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, 100vw">
-                <img src="../assets/img/galeria-aluno-azul-720.jpg" srcset="../assets/img/galeria-aluno-azul-480.jpg 480w, ../assets/img/galeria-aluno-azul-720.jpg 720w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, 100vw" width="720" height="960" alt="Student in a blue gi smiling, crouching on the mat during an outdoor class" loading="lazy" decoding="async">
+                <source type="image/webp" srcset="../assets/img/galeria-aluno-azul-480.webp 480w, ../assets/img/galeria-aluno-azul-720.webp 720w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, calc(100vw - 24px)">
+                <img src="../assets/img/galeria-aluno-azul-720.jpg" srcset="../assets/img/galeria-aluno-azul-480.jpg 480w, ../assets/img/galeria-aluno-azul-720.jpg 720w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, calc(100vw - 24px)" width="720" height="960" alt="Student in a blue gi smiling, crouching on the mat during an outdoor class" loading="lazy" decoding="async">
               </picture>
               <figcaption>Joy on the mat</figcaption>
             </figure>
             <figure class="col gallery-item mb-0">
               <picture>
-                <source type="image/webp" srcset="../assets/img/galeria-graduacao-480.webp 480w, ../assets/img/galeria-graduacao-960.webp 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, 100vw">
-                <img src="../assets/img/galeria-graduacao-960.jpg" srcset="../assets/img/galeria-graduacao-480.jpg 480w, ../assets/img/galeria-graduacao-960.jpg 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, 100vw" width="960" height="1280" alt="Coral belts and a black belt holding a promotion certificate at the Team Moreira academy" loading="lazy" decoding="async">
+                <source type="image/webp" srcset="../assets/img/galeria-graduacao-480.webp 480w, ../assets/img/galeria-graduacao-960.webp 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, calc(100vw - 24px)">
+                <img src="../assets/img/galeria-graduacao-960.jpg" srcset="../assets/img/galeria-graduacao-480.jpg 480w, ../assets/img/galeria-graduacao-960.jpg 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, calc(100vw - 24px)" width="960" height="1280" alt="Coral belts and a black belt holding a promotion certificate at the Team Moreira academy" loading="lazy" decoding="async">
               </picture>
               <figcaption>Belt promotion with Grandmaster Joe Moreira</figcaption>
             </figure>
             <figure class="col gallery-item mb-0">
               <picture>
-                <source type="image/webp" srcset="../assets/img/galeria-mestres-480.webp 480w, ../assets/img/galeria-mestres-960.webp 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, 100vw">
-                <img src="../assets/img/galeria-mestres-960.jpg" srcset="../assets/img/galeria-mestres-480.jpg 480w, ../assets/img/galeria-mestres-960.jpg 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, 100vw" width="960" height="720" alt="The project's black-belt instructors gathered among team flags by the reservoir" loading="lazy" decoding="async">
+                <source type="image/webp" srcset="../assets/img/galeria-mestres-480.webp 480w, ../assets/img/galeria-mestres-960.webp 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, calc(100vw - 24px)">
+                <img src="../assets/img/galeria-mestres-960.jpg" srcset="../assets/img/galeria-mestres-480.jpg 480w, ../assets/img/galeria-mestres-960.jpg 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, calc(100vw - 24px)" width="960" height="720" alt="The project's black-belt instructors gathered among team flags by the reservoir" loading="lazy" decoding="async">
               </picture>
               <figcaption>Our instructors</figcaption>
             </figure>
             <figure class="col gallery-item mb-0">
               <picture>
-                <source type="image/webp" srcset="../assets/img/galeria-aluna-480.webp 480w, ../assets/img/galeria-aluna-720.webp 720w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, 100vw">
-                <img src="../assets/img/galeria-aluna-720.jpg" srcset="../assets/img/galeria-aluna-480.jpg 480w, ../assets/img/galeria-aluna-720.jpg 720w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, 100vw" width="720" height="960" alt="Female student in a white gi in fighting stance on the mat, with other students training in the background" loading="lazy" decoding="async">
+                <source type="image/webp" srcset="../assets/img/galeria-aluna-480.webp 480w, ../assets/img/galeria-aluna-720.webp 720w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, calc(100vw - 24px)">
+                <img src="../assets/img/galeria-aluna-720.jpg" srcset="../assets/img/galeria-aluna-480.jpg 480w, ../assets/img/galeria-aluna-720.jpg 720w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, calc(100vw - 24px)" width="720" height="960" alt="Female student in a white gi in fighting stance on the mat, with other students training in the background" loading="lazy" decoding="async">
               </picture>
               <figcaption>Discipline and confidence</figcaption>
             </figure>
             <figure class="col gallery-item mb-0">
               <picture>
-                <source type="image/webp" srcset="../assets/img/galeria-treino-480.webp 480w, ../assets/img/galeria-treino-960.webp 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, 100vw">
-                <img src="../assets/img/galeria-treino-960.jpg" srcset="../assets/img/galeria-treino-480.jpg 480w, ../assets/img/galeria-treino-960.jpg 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, 100vw" width="960" height="720" alt="Students training in pairs on the mat during an indoor class" loading="lazy" decoding="async">
+                <source type="image/webp" srcset="../assets/img/galeria-treino-480.webp 480w, ../assets/img/galeria-treino-960.webp 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, calc(100vw - 24px)">
+                <img src="../assets/img/galeria-treino-960.jpg" srcset="../assets/img/galeria-treino-480.jpg 480w, ../assets/img/galeria-treino-960.jpg 960w" sizes="(min-width: 992px) 360px, (min-width: 576px) 50vw, calc(100vw - 24px)" width="960" height="720" alt="Students training in pairs on the mat during an indoor class" loading="lazy" decoding="async">
               </picture>
               <figcaption>Training as a team</figcaption>
             </figure>
@@ -548,8 +549,8 @@
             <div class="row g-0 align-items-stretch">
               <div class="col-md-5">
                 <picture>
-                  <source type="image/webp" srcset="../assets/img/sensei-ismaile-480.webp 480w, ../assets/img/sensei-ismaile-960.webp 960w" sizes="(min-width: 768px) 460px, 100vw">
-                  <img class="sensei-feature__photo" src="../assets/img/sensei-ismaile-960.jpg" srcset="../assets/img/sensei-ismaile-480.jpg 480w, ../assets/img/sensei-ismaile-960.jpg 960w" sizes="(min-width: 768px) 460px, 100vw" width="960" height="1200" alt="Sensei Ismaile Santos in a white gi with the Eddy North Fight team patch" loading="lazy" decoding="async">
+                  <source type="image/webp" srcset="../assets/img/sensei-ismaile-480.webp 480w, ../assets/img/sensei-ismaile-960.webp 960w" sizes="(min-width: 768px) 460px, calc(100vw - 24px)">
+                  <img class="sensei-feature__photo" src="../assets/img/sensei-ismaile-960.jpg" srcset="../assets/img/sensei-ismaile-480.jpg 480w, ../assets/img/sensei-ismaile-960.jpg 960w" sizes="(min-width: 768px) 460px, calc(100vw - 24px)" width="960" height="1200" alt="Sensei Ismaile Santos in a white gi with the Eddy North Fight team patch" loading="lazy" decoding="async">
                 </picture>
               </div>
               <div class="col-md-7">
@@ -725,8 +726,8 @@
               <p>Complementary activities happen through partnerships with supporting professionals, students in training, municipal and state schools, CRAS and the Child Protection Council — always with technical oversight and responsible coordination.</p>
               <div class="section-photo">
                 <picture>
-                  <source type="image/webp" srcset="../assets/img/equipe-apoio-480.webp 480w, ../assets/img/equipe-apoio-960.webp 960w" sizes="(min-width: 992px) 640px, 100vw">
-                  <img src="../assets/img/equipe-apoio-960.jpg" srcset="../assets/img/equipe-apoio-480.jpg 480w, ../assets/img/equipe-apoio-960.jpg 960w" sizes="(min-width: 992px) 640px, 100vw" width="960" height="640" alt="Instructors, volunteers and supporters of the project gathered among the team flags by the reservoir" loading="lazy" decoding="async">
+                  <source type="image/webp" srcset="../assets/img/equipe-apoio-480.webp 480w, ../assets/img/equipe-apoio-960.webp 960w" sizes="(min-width: 992px) 640px, calc(100vw - 24px)">
+                  <img src="../assets/img/equipe-apoio-960.jpg" srcset="../assets/img/equipe-apoio-480.jpg 480w, ../assets/img/equipe-apoio-960.jpg 960w" sizes="(min-width: 992px) 640px, calc(100vw - 24px)" width="960" height="640" alt="Instructors, volunteers and supporters of the project gathered among the team flags by the reservoir" loading="lazy" decoding="async">
                 </picture>
               </div>
             </div>
@@ -747,8 +748,8 @@
             <div class="col-lg-5">
               <div class="section-photo">
                 <picture>
-                  <source type="image/webp" srcset="../assets/img/aulao-comunidade-480.webp 480w, ../assets/img/aulao-comunidade-960.webp 960w" sizes="(min-width: 992px) 450px, 100vw">
-                  <img src="../assets/img/aulao-comunidade-960.jpg" srcset="../assets/img/aulao-comunidade-480.jpg 480w, ../assets/img/aulao-comunidade-960.jpg 960w" sizes="(min-width: 992px) 450px, 100vw" width="960" height="639" alt="Children, families and the community taking part in an outdoor open class" loading="lazy" decoding="async">
+                  <source type="image/webp" srcset="../assets/img/aulao-comunidade-480.webp 480w, ../assets/img/aulao-comunidade-960.webp 960w" sizes="(min-width: 992px) 450px, calc(100vw - 24px)">
+                  <img src="../assets/img/aulao-comunidade-960.jpg" srcset="../assets/img/aulao-comunidade-480.jpg 480w, ../assets/img/aulao-comunidade-960.jpg 960w" sizes="(min-width: 992px) 450px, calc(100vw - 24px)" width="960" height="639" alt="Children, families and the community taking part in an outdoor open class" loading="lazy" decoding="async">
                 </picture>
               </div>
             </div>
@@ -839,8 +840,8 @@
             <div class="col-md-6">
               <div class="section-photo">
                 <picture>
-                  <source type="image/webp" srcset="../assets/img/parceiro-veiculos-480.webp 480w, ../assets/img/parceiro-veiculos-960.webp 960w, ../assets/img/parceiro-veiculos-1280.webp 1280w" sizes="(min-width: 768px) 50vw, 100vw">
-                  <img src="../assets/img/parceiro-veiculos-960.jpg" srcset="../assets/img/parceiro-veiculos-480.jpg 480w, ../assets/img/parceiro-veiculos-960.jpg 960w, ../assets/img/parceiro-veiculos-1280.jpg 1280w" sizes="(min-width: 768px) 50vw, 100vw" width="1280" height="852" alt="Project instructors and supporters next to a partner company's vehicles during an event" loading="lazy" decoding="async">
+                  <source type="image/webp" srcset="../assets/img/parceiro-veiculos-480.webp 480w, ../assets/img/parceiro-veiculos-960.webp 960w, ../assets/img/parceiro-veiculos-1280.webp 1280w" sizes="(min-width: 768px) 50vw, calc(100vw - 24px)">
+                  <img src="../assets/img/parceiro-veiculos-960.jpg" srcset="../assets/img/parceiro-veiculos-480.jpg 480w, ../assets/img/parceiro-veiculos-960.jpg 960w, ../assets/img/parceiro-veiculos-1280.jpg 1280w" sizes="(min-width: 768px) 50vw, calc(100vw - 24px)" width="1280" height="852" alt="Project instructors and supporters next to a partner company's vehicles during an event" loading="lazy" decoding="async">
                 </picture>
               </div>
             </div>
@@ -937,7 +938,7 @@
     </footer>
 
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous" defer></script>
+    <script src="../vendor/bootstrap-5.3.8/bootstrap.bundle.min.js" defer></script>
     <script src="../js/main.js" defer></script>
   </body>
 </html>

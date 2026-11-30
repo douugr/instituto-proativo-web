@@ -8,13 +8,13 @@
 
 Landing page de uma única página, em português (com versões em inglês e espanhol desde a feature 005), que apresenta o Instituto Pró-Ativo e o Projeto Jiu-Jitsu Para Todos (história, desafio social, atuação, metodologia, equipe, impacto, governança, formas de apoio, destinação de recursos e contrapartidas) e converte visitantes em contatos, principalmente pelo WhatsApp (14) 99681-6005. Cotas de patrocínio ficam de fora.
 
-Abordagem técnica: site estático em **HTML5 + CSS + Bootstrap 5.3** (CDN com SRI), com JavaScript mínimo, sem etapa de build. O código do site fica em `site/` e é publicado no **GitHub Pages via GitHub Actions** (validação de HTML e links antes do deploy) no domínio **institutoproativo.com.br** (DNS no Registro.br, HTTPS obrigatório). Estatísticas de visitas e cliques sem cookies com **GoatCounter**. Detalhes e alternativas em [research.md](research.md).
+Abordagem técnica: site estático em **HTML5 + CSS + Bootstrap 5.3** (CDN com SRI; servido pelo próprio site desde a 007), com JavaScript mínimo, sem etapa de build. O código do site fica em `site/` e é publicado no **GitHub Pages via GitHub Actions** (validação de HTML e links antes do deploy) no domínio **institutoproativo.com.br** (DNS no Registro.br, HTTPS obrigatório). Estatísticas de visitas e cliques sem cookies com **GoatCounter**. Detalhes e alternativas em [research.md](research.md).
 
 ## Technical Context
 
 **Language/Version**: HTML5, CSS3 (custom properties), JavaScript ES2020 (mínimo, opcional)
 
-**Primary Dependencies**: Bootstrap 5.3.x (CSS + bundle JS) via jsDelivr com SRI; ícones do Bootstrap Icons embutidos como SVG no HTML (desde a 006; antes, fonte via CDN); Google Fonts (Barlow, Barlow Semi Condensed); GoatCounter (estatística sem cookies)
+**Primary Dependencies**: Bootstrap 5.3.8 (CSS + bundle JS) servido pelo próprio site em `site/vendor/` (desde a 007; antes via jsDelivr com SRI); ícones do Bootstrap Icons embutidos como SVG no HTML (desde a 006; antes, fonte via CDN); Google Fonts (Barlow, Barlow Semi Condensed); GoatCounter (estatística sem cookies)
 
 **Storage**: N/A (conteúdo estático no HTML; nenhum dado de visitante armazenado)
 
