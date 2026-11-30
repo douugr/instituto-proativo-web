@@ -59,5 +59,6 @@ Espanhol: use o espanhol neutro da América Latina com tratamento **tú** ("Cono
 ## Outras regras do projeto
 
 - Trabalhe em branch (`NNN-descricao`) e abra PR para `main`; o merge publica no GitHub Pages.
+- Ícones: são SVGs do Bootstrap Icons embutidos no começo do `<body>` (`<symbol id="i-nome">`). Para usar um ícone novo, copie o SVG de https://icons.getbootstrap.com como `<symbol>` nas três páginas e use `<svg class="bi" aria-hidden="true"><use href="#i-nome"></use></svg>`. Não volte a carregar a fonte de ícones pela CDN (pesa ~140 KB e atrasa a primeira exibição).
 - Fotos: versões `.webp` e `.jpg` em `site/assets/img/`, com `width`, `height` e `alt` descritivo (nos 3 idiomas); registrar a origem em `design-sources/README.md`.
 - Antes de abrir o PR: `npx --yes html-validate@9 "site/**/*.html"` e `python3 .github/scripts/check-i18n.py`.

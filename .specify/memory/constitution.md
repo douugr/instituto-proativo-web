@@ -1,50 +1,78 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+- Versão: (template) → 1.0.0 — primeira ratificação
+- Princípios definidos: I. Simplicidade; II. Três idiomas sempre juntos; III. Acessibilidade e mobile-first;
+  IV. Privacidade (LGPD); V. Desempenho; VI. Conteúdo fiel e sem cotas; VII. Publicação segura
+- Seções adicionadas: Restrições técnicas; Fluxo de trabalho; Governança
+- Templates: plan-template.md (Constitution Check lê este arquivo — sem mudança necessária);
+  spec-template.md e tasks-template.md — sem mudança necessária
+- Pendências: nenhuma
+-->
 
-## Core Principles
+# Constituição do site do Instituto Pró-Ativo
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+Princípios que valem para qualquer mudança no site institucional do Instituto Pró-Ativo e do Projeto Jiu-Jitsu Para Todos (`site/`). Detalhes operacionais ficam no [AGENTS.md](../../AGENTS.md) e no [README.md](../../README.md).
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+## Princípios
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### I. Simplicidade
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+O site é HTML + CSS + Bootstrap, publicado como arquivos estáticos, **sem etapa de build, sem framework JavaScript e sem backend**. O JavaScript é opcional: todo conteúdo e todo link MUST funcionar com JavaScript desativado. Qualquer nova dependência, ferramenta de build ou serviço externo MUST ser justificada no plano da feature (Complexity Tracking).
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+*Por quê*: o site é mantido por voluntários e precisa continuar editável e publicável sem conhecimento especializado.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### II. Três idiomas sempre juntos (NÃO NEGOCIÁVEL)
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+O site existe em português (`site/index.html`, fonte), inglês (`site/en/`) e espanhol da América Latina (`site/es/`). Toda alteração de conteúdo ou estrutura MUST ser aplicada nas três versões **no mesmo PR**, seguindo o glossário do AGENTS.md. Páginas novas MUST nascer nos três idiomas, com `hreflang` e entrada no `sitemap.xml`. O `check-i18n.py` MUST passar.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+*Por quê*: uma versão desatualizada passa informação errada a apoiadores e parceiros de fora do Brasil.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### III. Acessibilidade e mobile-first
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+O site MUST atender à WCAG 2.1 AA (contraste, `alt` descritivo, foco visível, navegação por teclado, hierarquia de títulos) e funcionar sem rolagem horizontal a partir de 320 px. Toda imagem MUST ter `width`, `height` e `alt` (ou `alt=""` se decorativa) nos três idiomas.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+*Por quê*: o público chega principalmente pelo celular (QR code no panfleto, Instagram) e inclui famílias de crianças atípicas.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+### IV. Privacidade (LGPD)
+
+O site MUST NOT criar cookies, ter formulários ou armazenar dados pessoais de visitantes. Estatísticas só agregadas e sem cookies (GoatCounter). Telefones pessoais da equipe MUST NOT aparecer; o único telefone de atendimento é o do instituto.
+
+*Por quê*: dispensa aviso de cookies e tratamento de dados pessoais, e protege a equipe.
+
+### V. Desempenho
+
+Primeira dobra legível em ≤ 3 s em 4G, Lighthouse mobile Performance ≥ 90 (demais categorias ≥ 95) e ≤ 1,5 MB no primeiro carregamento. Fotos MUST ter versões `.webp` e `.jpg` em tamanhos responsivos (`srcset`/`sizes`) e `loading="lazy"` fora da primeira dobra.
+
+*Por quê*: boa parte do público usa celulares simples e plano de dados limitado.
+
+### VI. Conteúdo fiel e sem cotas
+
+Textos, números de impacto e fotos MUST vir dos materiais oficiais do instituto ou de pedido explícito dele; números divergentes MUST ser resolvidos com o instituto antes de publicar (fonte em `data-model.md`). As cotas de patrocínio (níveis e valores) MUST NOT aparecer no site até decisão contrária registrada em spec (FR-019) — o CI bloqueia. Fotos de crianças só com autorização de uso de imagem dos responsáveis, com origem registrada em `design-sources/README.md`.
+
+*Por quê*: credibilidade é o principal ativo de uma OSC.
+
+### VII. Publicação segura
+
+Só a pasta `site/` vai ao ar. Toda mudança passa por branch `NNN-descricao` e Pull Request para `main`; o CI (html-validate, check-i18n, lychee, bloqueio de cotas) MUST passar antes do merge, e o merge publica no GitHub Pages com HTTPS obrigatório.
+
+*Por quê*: o merge é a publicação; não existe ambiente intermediário.
+
+## Restrições técnicas
+
+- Bootstrap 5.3 via CDN com SRI (`integrity` + `crossorigin`); fontes Barlow / Barlow Semi Condensed.
+- Ícones: Bootstrap Icons embutidos como `<symbol>` SVG no início do `<body>` (sem fonte de ícones nem CSS externo), usados com `<svg class="bi" aria-hidden="true"><use href="#i-nome"></use></svg>`.
+- Identidade visual centralizada em `site/css/styles.css` (variáveis `--pa-*` e sobrescritas `--bs-*`).
+- Hospedagem GitHub Pages, domínio `institutoproativo.com.br` (DNS no Registro.br).
+- Navegadores-alvo: duas últimas versões de Chrome, Safari iOS, Firefox, Edge e Samsung Internet.
+
+## Fluxo de trabalho
+
+1. Mudanças maiores (nova seção, nova página, novo serviço) começam como feature do Spec Kit em `specs/NNN-*/`; ajustes pequenos de texto ou foto podem ir direto em PR.
+2. Antes do PR: `npx --yes html-validate@9 "site/**/*.html"` e `python3 .github/scripts/check-i18n.py`.
+3. Depois do merge: conferir a página publicada nos três idiomas.
+
+## Governança
+
+Esta constituição prevalece sobre outras práticas do repositório. O "Constitution Check" de cada plano MUST verificar os princípios acima; violações só com justificativa no Complexity Tracking. Emendas são feitas por PR que altere este arquivo, com nova versão semântica (MAJOR: remove ou redefine princípio; MINOR: novo princípio ou seção; PATCH: redação) e atualização do Sync Impact Report.
+
+**Version**: 1.0.0 | **Ratified**: 2026-11-30 | **Last Amended**: 2026-11-30

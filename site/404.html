@@ -25,10 +25,34 @@
     <main class="min-vh-100 d-flex align-items-center text-center">
       <div class="container py-5">
         <img src="assets/brand/brasao-160.png" alt="Brasão do Instituto Pró-Ativo" width="120" height="136" class="mb-4">
-        <h1 class="text-white text-uppercase">Página não encontrada</h1>
-        <p class="lead">O endereço que você procurou não existe ou mudou de lugar.</p>
-        <a class="btn btn-gold btn-lg mt-3" href="./">Voltar para o início</a>
+        <h1 id="erro-titulo" class="text-white text-uppercase">Página não encontrada</h1>
+        <p id="erro-texto" class="lead">O endereço que você procurou não existe ou mudou de lugar.</p>
+        <a id="erro-voltar" class="btn btn-gold btn-lg mt-3" href="./">Voltar para o início</a>
+        <p class="mt-4 small">
+          <a class="text-white" href="./" hreflang="pt-BR" lang="pt-BR">Português</a> ·
+          <a class="text-white" href="en/" hreflang="en" lang="en">English</a> ·
+          <a class="text-white" href="es/" hreflang="es-419" lang="es-419">Español</a>
+        </p>
       </div>
     </main>
+    <script>
+      // O GitHub Pages usa este mesmo arquivo para qualquer endereço inexistente.
+      // Se o endereço estiver em /en/ ou /es/, mostra a mensagem nesse idioma.
+      (function () {
+        var m = location.pathname.match(/^(?:\/instituto-proativo-web)?\/(en|es)(\/|$)/);
+        if (!m) return;
+        var t = {
+          en: { lang: "en", title: "Page not found – Instituto Pró-Ativo", h1: "Page not found", p: "The address you were looking for doesn't exist or has moved.", btn: "Back to home", href: "en/" },
+          es: { lang: "es-419", title: "Página no encontrada – Instituto Pró-Ativo", h1: "Página no encontrada", p: "La dirección que buscaste no existe o cambió de lugar.", btn: "Volver al inicio", href: "es/" }
+        }[m[1]];
+        document.documentElement.lang = t.lang;
+        document.title = t.title;
+        document.getElementById("erro-titulo").textContent = t.h1;
+        document.getElementById("erro-texto").textContent = t.p;
+        var b = document.getElementById("erro-voltar");
+        b.textContent = t.btn;
+        b.setAttribute("href", t.href);
+      })();
+    </script>
   </body>
 </html>

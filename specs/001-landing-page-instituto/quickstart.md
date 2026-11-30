@@ -37,7 +37,7 @@ grep -RniE "\\b(bronze|prata|ouro|master)\\b|R\\$ ?(500|1\\.000|2\\.000)" site &
 
 ### 4.1 Visibilidade do repositório
 
-O repositório está **privado**. No plano gratuito do GitHub, o Pages só funciona em repositório **público**.
+✅ Feito: o repositório já é **público**. (No plano gratuito do GitHub, o Pages só funciona em repositório público.)
 
 - GitHub → repositório → **Settings → General → Danger Zone → Change visibility → Make public**
 - (Alternativa: assinar GitHub Pro e manter privado.)

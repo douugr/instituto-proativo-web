@@ -6,7 +6,7 @@
 
 ## Summary
 
-Landing page de uma única página, em português, que apresenta o Instituto Pró-Ativo e o Projeto Jiu-Jitsu Para Todos (história, desafio social, atuação, metodologia, equipe, impacto, governança, formas de apoio, destinação de recursos e contrapartidas) e converte visitantes em contatos, principalmente pelo WhatsApp (14) 99681-6005. Cotas de patrocínio ficam de fora.
+Landing page de uma única página, em português (com versões em inglês e espanhol desde a feature 005), que apresenta o Instituto Pró-Ativo e o Projeto Jiu-Jitsu Para Todos (história, desafio social, atuação, metodologia, equipe, impacto, governança, formas de apoio, destinação de recursos e contrapartidas) e converte visitantes em contatos, principalmente pelo WhatsApp (14) 99681-6005. Cotas de patrocínio ficam de fora.
 
 Abordagem técnica: site estático em **HTML5 + CSS + Bootstrap 5.3** (CDN com SRI), com JavaScript mínimo, sem etapa de build. O código do site fica em `site/` e é publicado no **GitHub Pages via GitHub Actions** (validação de HTML e links antes do deploy) no domínio **institutoproativo.com.br** (DNS no Registro.br, HTTPS obrigatório). Estatísticas de visitas e cliques sem cookies com **GoatCounter**. Detalhes e alternativas em [research.md](research.md).
 
@@ -14,11 +14,11 @@ Abordagem técnica: site estático em **HTML5 + CSS + Bootstrap 5.3** (CDN com S
 
 **Language/Version**: HTML5, CSS3 (custom properties), JavaScript ES2020 (mínimo, opcional)
 
-**Primary Dependencies**: Bootstrap 5.3.x (CSS + bundle JS) e Bootstrap Icons 1.11.x via jsDelivr com SRI; Google Fonts (Barlow, Barlow Semi Condensed); GoatCounter (estatística sem cookies)
+**Primary Dependencies**: Bootstrap 5.3.x (CSS + bundle JS) via jsDelivr com SRI; ícones do Bootstrap Icons embutidos como SVG no HTML (desde a 006; antes, fonte via CDN); Google Fonts (Barlow, Barlow Semi Condensed); GoatCounter (estatística sem cookies)
 
 **Storage**: N/A (conteúdo estático no HTML; nenhum dado de visitante armazenado)
 
-**Testing**: `html-validate` e `lychee` (links) no GitHub Actions; Lighthouse e axe DevTools manuais; roteiro de aceite em [quickstart.md](quickstart.md)
+**Testing**: `html-validate`, `check-i18n.py` (três idiomas com a mesma estrutura) e `lychee` (links) no GitHub Actions; Lighthouse e axe DevTools manuais; roteiro de aceite em [quickstart.md](quickstart.md)
 
 **Target Platform**: Navegadores modernos (2 últimas versões de Chrome, Safari iOS, Firefox, Edge, Samsung Internet), mobile-first a partir de 320 px; hospedagem GitHub Pages
 
@@ -34,9 +34,9 @@ Abordagem técnica: site estático em **HTML5 + CSS + Bootstrap 5.3** (CDN com S
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-O arquivo `.specify/memory/constitution.md` ainda é o template padrão, sem princípios definidos. **Não há gates a avaliar → PASS.**
+*Nota (2026-11-30)*: quando este plano foi escrito, `.specify/memory/constitution.md` ainda era o template padrão. Os princípios abaixo foram formalizados na [constituição v1.0.0](../../.specify/memory/constitution.md) (que também inclui a regra dos três idiomas); este plano está em conformidade com ela → **PASS**.
 
-Princípios seguidos mesmo sem constituição formal (podem virar a constituição do projeto via `/speckit-constitution`):
+Princípios seguidos (hoje na constituição):
 
 | Princípio | Como o plano atende |
 |-----------|---------------------|
@@ -71,24 +71,28 @@ specs/001-landing-page-instituto/
 
 ```text
 site/                           # Raiz publicada no GitHub Pages
-├── index.html                  # Página única com todas as seções
+├── index.html                  # Página única com todas as seções (português, fonte)
+├── en/index.html               # Versão em inglês (feature 005)
+├── es/index.html               # Versão em espanhol da América Latina (feature 005)
 ├── CNAME                       # institutoproativo.com.br
 ├── robots.txt
 ├── sitemap.xml
 ├── site.webmanifest
 ├── favicon.ico
-├── 404.html                    # Página simples com link para a home
+├── 404.html                    # Página de erro; mostra o texto em EN/ES conforme o endereço
 ├── css/
 │   └── styles.css              # Identidade visual (sobrescreve variáveis --bs-*), componentes próprios
 ├── js/
-│   └── main.js                 # Ano no rodapé; fecha menu móvel ao clicar em âncora
+│   └── main.js                 # Ano no rodapé; fecha menu móvel e seletor de idioma
 └── assets/
     ├── brand/                  # brasão (png), ícones 32/180/192/512, og-image.jpg (1200×630)
     └── img/                    # fotos otimizadas (webp + jpg, 480/960/1600 px)
 
 .github/
-└── workflows/
-    └── pages.yml               # Validação (html-validate, lychee) + deploy no GitHub Pages
+├── workflows/
+│   └── pages.yml               # Validação (html-validate, check-i18n, lychee, cotas) + deploy no GitHub Pages
+└── scripts/
+    └── check-i18n.py           # Confere se EN e ES acompanham a estrutura do português
 
 .htmlvalidate.json              # Regras do html-validate
 lychee.toml                     # Configuração do verificador de links (exclusões, timeout)
@@ -99,7 +103,7 @@ README.md                       # Como rodar, publicar e atualizar conteúdo
 
 ## Configuração do GitHub Pages (resumo — passo a passo em quickstart.md)
 
-1. **Visibilidade**: o repositório está **privado**. No plano gratuito, o Pages exige repositório **público** → tornar público (ou ter GitHub Pro).
+1. **Visibilidade**: o Pages no plano gratuito exige repositório **público** → ✅ repositório tornado público.
 2. **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 3. **Verificar o domínio** na conta (Settings → Pages → Add a domain) com o TXT `_github-pages-challenge-douugr` no Registro.br.
 4. **DNS no Registro.br**: 4 registros `A` + 4 `AAAA` no apex e `CNAME www → douugr.github.io.`
@@ -110,7 +114,7 @@ README.md                       # Como rodar, publicar e atualizar conteúdo
 
 | Item | Responsável | Impacto se faltar |
 |------|-------------|-------------------|
-| Tornar o repositório público (ou GitHub Pro) | Usuário | Pages não pode ser ativado |
+| ~~Tornar o repositório público~~ ✅ feito | Usuário | Pages não pode ser ativado |
 | Acesso ao painel do Registro.br para DNS | Usuário | Site só disponível em `douugr.github.io/instituto-proativo-web` |
 | Conta GoatCounter | Usuário | Estatísticas desativadas (site funciona normalmente) |
 | Fotos em boa resolução (equipe, aulas) | Instituto | Uso das imagens extraídas dos PDFs, com qualidade menor |
