@@ -41,3 +41,18 @@ Origens:
 | `grupo-lago` | Drive `IMG-20260415-WA0013.jpg.jpeg` | Fundo da citação |
 
 Fotos da equipe: só o Sensei Ismaile foi identificado (Drive `004.jpeg`); os demais instrutores seguem com avatares de iniciais até o instituto enviar retratos identificados.
+
+## Landing da Despedida de Ano 2026 (`site/despedida-2026/`)
+
+Fonte: **Proposta** = `Proposta_Apoio_IPA_Despedida_2026.pdf` (proposta de apoio do instituto, dez/2026). As fotos à beira da represa são do fotógrafo **Marllos Rodrigues**, como as do site principal.
+
+| Nome | Origem | Uso |
+|------|--------|-----|
+| `eddy-north` | Proposta, p1 (foto do Mestre Eddy North com o brasão ao fundo) | Seção do Mestre Eddy |
+| `aulao-represa` | Proposta, p2 (segunda foto; aulão sobre o tatame à beira da represa), bordas brancas cortadas | Destaque "Confraternização com as famílias" |
+| `despedida-hero` | Derivada de `turma-represa` (bordas brancas cortadas; WebP q60 / JPEG q70, fica sob a camada azul) | Fundo da abertura |
+| `mapa-chacara` | Captura do Google Maps (satélite) com o trajeto, enviada pelo usuário em 2026-12-02; ampliada 2×, com contraste ajustado e rótulos novos ("Av. Com. José Zillo · Injex · Sergan" e "Chácara Vovô Codé"), sem palavras de idioma | Seção "Data e local" (crédito "Google Maps" na legenda) |
+| `og-despedida-2026-pt/en/es` | Montagem 1200×630: `turma-represa` + brasão + texto em Barlow, um por idioma | Pré-visualização do link (WhatsApp/redes) |
+
+O mockup visual enviado junto com a proposta serviu só de referência de estrutura: as pessoas e o mapa dele são ilustrativos e **não** foram usados.
+
