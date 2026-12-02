@@ -51,6 +51,7 @@ Fonte: **Proposta** = `Proposta_Apoio_IPA_Despedida_2026.pdf` (proposta de apoio
 | `eddy-north` | Proposta, p1 (foto do Mestre Eddy North com o brasão ao fundo) | Seção do Mestre Eddy |
 | `aulao-represa` | Proposta, p2 (segunda foto; aulão sobre o tatame à beira da represa), bordas brancas cortadas | Destaque "Confraternização com as famílias" |
 | `despedida-hero` | Derivada de `turma-represa` (bordas brancas cortadas; WebP q60 / JPEG q70, fica sob a camada azul) | Fundo da abertura |
+| `mapa-chacara` | Captura do Google Maps (satélite) com o trajeto, enviada pelo usuário em 2026-12-02; ampliada 2×, com contraste ajustado e rótulos novos ("Av. Com. José Zillo · Injex · Sergan" e "Chácara Vovô Codé"), sem palavras de idioma | Seção "Data e local" (crédito "Google Maps" na legenda) |
 | `og-despedida-2026-pt/en/es` | Montagem 1200×630: `turma-represa` + brasão + texto em Barlow, um por idioma | Pré-visualização do link (WhatsApp/redes) |
 
 O mockup visual enviado junto com a proposta serviu só de referência de estrutura: as pessoas e o mapa dele são ilustrativos e **não** foram usados.

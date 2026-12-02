@@ -220,3 +220,25 @@
 #mestre-eddy .sensei-feature__photo {
   object-position: center top;
 }
+
+/* ---------- Mapa de como chegar ---------- */
+.event-map {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(232, 180, 35, 0.35);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.event-map img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.event-map figcaption {
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.event-map__credit {
+  color: #b8c2d8;
+}

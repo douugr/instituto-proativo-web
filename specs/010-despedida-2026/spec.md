@@ -33,14 +33,14 @@ Ter uma página para convidar pessoas para o evento de fim de ano do instituto (
   - números do instituto;
   - chamada final.
 - **FR-05** Os botões levam ao WhatsApp do instituto (+55 14 99681-6005) com uma mensagem pronta diferente para cada caso: confirmar presença ou apoiar como empresa.
-- **FR-06** O endereço exato não é publicado. A página informa que local e trajeto são enviados na confirmação pelo WhatsApp, como diz a proposta ("o local e o horário detalhado seguem junto com a confirmação").
+- **FR-06** A seção "Data e local" traz o mapa de como chegar enviado pelo usuário (captura do Google Maps com o trajeto), com rótulos refeitos para facilitar a leitura, o trajeto descrito em texto nos três idiomas e a fonte da imagem. O endereço exato não é publicado. Se a pessoa precisar, o instituto manda a localização pelo WhatsApp na confirmação.
 - **FR-07** Nenhum valor nem nível de cota (FR-019 da feature 001). A palavra "cota" só aparece no texto genérico do passo de confirmação.
 - **FR-08** Mesmos padrões do site: Bootstrap e fontes locais, ícones SVG embutidos, fotos `.webp`/`.jpg` responsivas, WCAG 2.1 AA, funcionamento sem JavaScript e GoatCounter com eventos `despedida-*` (com sufixo `-en`/`-es` nas traduções).
 - **FR-09** O `check-i18n.py` passa a conferir também as três versões desta página.
 
 ## Fora do escopo
 
-- Mapa ou endereço público.
+- Mapa interativo ou endereço exato (o mapa é uma imagem).
 - Formulário de inscrição: a confirmação é pelo WhatsApp, sem coleta de dados no site (LGPD).
 - Link no site principal.
 
