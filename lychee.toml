@@ -15,4 +15,5 @@ exclude = [
   'fonts\.googleapis\.com',
   'fonts\.gstatic\.com',
   'google\.com/maps',
+  'maps\.app\.goo\.gl',  # link curto do Google Maps (Despedida 2026): responde 403 para robôs
 ]

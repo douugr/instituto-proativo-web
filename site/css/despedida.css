@@ -1,15 +1,30 @@
 /* =====================================================================
-   Landing page da Despedida de Ano 2026 (site/despedida-2026/ e traduções)
-   Complementa o styles.css: use as mesmas variáveis --pa-*.
+   Landing da Despedida Pró-Ativo 2026 (site/despedida-2026/ e traduções)
+   Página curta, para abrir pelo WhatsApp e agir rápido (confirmar presença
+   ou apoiar com PIX). Complementa o styles.css: use as variáveis --pa-*.
    ===================================================================== */
+
+/* ---------- Cabeçalho simples (sem menu) ---------- */
+.event-header {
+  background: var(--pa-navy);
+  padding: 0.6rem 0;
+}
+
+.event-header .navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0;
+}
 
 /* ---------- Abertura ---------- */
 .event-hero {
-  min-height: min(100svh, 820px);
+  min-height: 0;
+  padding: clamp(2.5rem, 2rem + 4vw, 5rem) 0 clamp(2.5rem, 2rem + 3vw, 4.5rem);
 }
 
 .event-hero__content {
-  max-width: 46rem;
+  max-width: 48rem;
 }
 
 .event-hero .eyebrow {
@@ -17,7 +32,8 @@
 }
 
 .event-hero h1 {
-  font-size: clamp(2.1rem, 1.2rem + 3.6vw, 3.7rem);
+  font-size: clamp(1.9rem, 1.2rem + 3vw, 3.3rem);
+  line-height: 1.08;
 }
 
 .event-meta {
@@ -26,9 +42,9 @@
   margin: 1.25rem 0 0;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem 1.75rem;
+  gap: 0.5rem 1.5rem;
   font-weight: 600;
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   color: var(--pa-white);
 }
 
@@ -40,93 +56,42 @@
 
 .event-meta .bi {
   color: var(--pa-gold);
-  font-size: 1.25rem;
+  font-size: 1.2rem;
 }
 
-/* ---------- Destaques do dia ---------- */
-.highlight-card {
-  height: 100%;
+.event-ctas {
   display: flex;
-  flex-direction: column;
-  background: var(--pa-white);
-  border-radius: 1rem;
-  overflow: hidden;
-  box-shadow: 0 0.75rem 2rem rgba(15, 35, 80, 0.12);
-  text-align: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
 }
 
-.highlight-card__img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-}
-
-.highlight-card__icon {
-  position: relative;
-  margin: -1.75rem auto 0;
-}
-
-.highlight-card__body {
-  padding: 1rem 1.5rem 1.75rem;
-}
-
-.highlight-card h3 {
-  font-size: 1.45rem;
-  margin-bottom: 0.5rem;
-}
-
-/* ---------- Programação ---------- */
-.agenda {
-  list-style: none;
-  counter-reset: agenda;
-  padding: 0;
-  margin: 1.5rem 0 0;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.75rem 2rem;
-}
-
-@media (min-width: 768px) {
-  .agenda {
-    grid-auto-flow: column;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: repeat(4, auto);
+@media (max-width: 575.98px) {
+  .event-ctas .btn {
+    width: 100%;
   }
 }
 
-.agenda li {
-  counter-increment: agenda;
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding: 0.75rem 1rem;
-  background: var(--pa-white);
-  border-radius: 0.75rem;
-  border-left: 4px solid var(--pa-gold);
-  font-weight: 600;
-  font-size: 1.1rem;
-  color: var(--pa-navy);
+/* ---------- Blocos curtos ---------- */
+.event-block {
+  padding: clamp(2.25rem, 1.75rem + 2.5vw, 3.75rem) 0;
 }
 
-.agenda li::before {
-  content: counter(agenda);
-  flex-shrink: 0;
-  width: 2.5rem;
-  height: 2.5rem;
-  border-radius: 50%;
-  background: var(--pa-navy);
-  color: var(--pa-gold);
-  font-family: var(--pa-font-title);
-  font-size: 1.35rem;
-  font-weight: 800;
-  line-height: 2.5rem;
-  text-align: center;
+.event-block--alt {
+  background: var(--pa-gray);
 }
 
-/* ---------- Data e local ---------- */
-.event-info {
+.event-block .container {
+  max-width: 720px;
+}
+
+.event-block__title {
+  font-size: clamp(1.6rem, 1.3rem + 1.4vw, 2.2rem);
+  margin-bottom: 1.25rem;
+}
+
+/* O que vai rolar */
+.event-list {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -134,111 +99,85 @@
   gap: 1rem;
 }
 
-.event-info li {
+.event-list li {
   display: flex;
   align-items: center;
   gap: 1rem;
-  padding: 1.1rem 1.25rem;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(232, 180, 35, 0.35);
-  border-radius: 1rem;
+}
+
+.event-list .card-icon {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.event-list strong {
+  display: block;
   font-family: var(--pa-font-title);
-  font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.6rem);
-  font-weight: 700;
-  color: var(--pa-white);
+  font-size: 1.25rem;
+  color: var(--pa-navy);
   line-height: 1.2;
 }
 
-.event-info__label {
-  display: block;
-  font-family: var(--pa-font-body);
+/* ---------- PIX ---------- */
+.pix-card {
+  background: var(--pa-white);
+  border-radius: 1rem;
+  border-top: 5px solid var(--pa-gold);
+  box-shadow: 0 0.75rem 2rem rgba(15, 35, 80, 0.12);
+  padding: clamp(1.5rem, 1.1rem + 2vw, 2.5rem);
+  text-align: center;
+}
+
+.pix-card__label {
   font-size: 0.85rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--pa-gold);
-  margin-bottom: 0.15rem;
+  color: var(--pa-gold-dark);
 }
 
-.card-icon--gold {
-  background: var(--pa-gold);
+.pix-card__key {
+  font-family: var(--pa-font-title);
+  font-size: clamp(1.7rem, 1.3rem + 2vw, 2.4rem);
+  font-weight: 800;
   color: var(--pa-navy);
-  box-shadow: 0 0 0 4px rgba(232, 180, 35, 0.25);
+  letter-spacing: 0.02em;
+  margin-bottom: 0.25rem;
+  user-select: all;
+  overflow-wrap: anywhere;
 }
 
-/* ---------- Para empresas: como confirmar ---------- */
-.event-confirm {
-  background: var(--pa-gray);
-  border-radius: 1rem;
-  border-top: 4px solid var(--pa-gold);
-  padding: clamp(1.5rem, 1rem + 2vw, 2.5rem);
-}
-
-.event-confirm h3 {
+.pix-card__owner {
+  font-weight: 600;
   margin-bottom: 1.25rem;
 }
 
-.steps--compact li {
-  padding: 0 0 1.25rem 3.5rem;
-  min-height: 2.5rem;
+/* ---------- Como chegar ---------- */
+.event-address {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
 }
 
-.steps--compact li::before {
-  width: 2.5rem;
-  height: 2.5rem;
-  font-size: 1.4rem;
-  line-height: 2.5rem;
-}
-
-.steps--compact li::after {
-  left: 1.15rem;
-  top: 2.5rem;
-}
-
-.steps--compact li:last-child {
-  padding-bottom: 1.75rem;
-}
-
-/* ---------- Chamada final ---------- */
-.event-final {
-  background:
-    radial-gradient(ellipse at top, rgba(232, 180, 35, 0.18), transparent 60%),
-    var(--pa-navy);
-}
-
-.event-final h2 {
-  font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem);
-  text-transform: uppercase;
-}
-
-/* Cartões empilhados na seção "Para empresas" (o .pa-card do site usa height: 100%) */
-.event-card {
-  height: auto;
-}
-
-/* Foto do Mestre Eddy: no celular a foto é cortada na altura; manter o rosto visível */
-#mestre-eddy .sensei-feature__photo {
-  object-position: center top;
-}
-
-/* ---------- Mapa de como chegar ---------- */
-.event-map {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(232, 180, 35, 0.35);
-  border-radius: 1rem;
-  overflow: hidden;
+.event-address strong {
+  display: block;
+  font-family: var(--pa-font-title);
+  font-size: 1.35rem;
+  color: var(--pa-navy);
 }
 
 .event-map img {
   display: block;
   width: 100%;
   height: auto;
+  border-radius: 1rem;
 }
 
 .event-map figcaption {
-  padding: 1.25rem 1.5rem 1.5rem;
+  margin-top: 0.5rem;
+  color: #5b6478;
 }
 
-.event-map__credit {
-  color: #b8c2d8;
+/* ---------- Rodapé ---------- */
+.event-footer {
+  padding: 2.5rem 0 calc(2rem + 64px);
 }
