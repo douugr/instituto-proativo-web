@@ -11,7 +11,10 @@ site/                 # tudo o que vai ao ar (raiz do GitHub Pages)
   index.html          # a página em português, com todas as seções
   en/index.html       # versão em inglês
   es/index.html       # versão em espanhol (América Latina)
+  despedida-2026/     # landing da Despedida de Ano 2026 (+ en/despedida-2026/ e es/despedida-2026/);
+                      #   envio controlado: noindex, fora do sitemap, sem link no site principal
   css/styles.css      # identidade visual (cores, fontes, componentes)
+  css/despedida.css   # estilos só da landing da Despedida de Ano 2026
   vendor/             # Bootstrap 5.3.8 (cópia oficial, servida pelo próprio site)
   fonts/              # Barlow e Barlow Semi Condensed (WOFF2, só caracteres latinos; licença OFL)
   js/main.js          # ano no rodapé, fechamento do menu no celular e do seletor de idioma

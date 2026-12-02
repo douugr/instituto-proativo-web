@@ -1,0 +1,222 @@
+/* =====================================================================
+   Landing page da Despedida de Ano 2026 (site/despedida-2026/ e traduções)
+   Complementa o styles.css: use as mesmas variáveis --pa-*.
+   ===================================================================== */
+
+/* ---------- Abertura ---------- */
+.event-hero {
+  min-height: min(100svh, 820px);
+}
+
+.event-hero__content {
+  max-width: 46rem;
+}
+
+.event-hero .eyebrow {
+  color: var(--pa-gold);
+}
+
+.event-hero h1 {
+  font-size: clamp(2.1rem, 1.2rem + 3.6vw, 3.7rem);
+}
+
+.event-meta {
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.75rem;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--pa-white);
+}
+
+.event-meta li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.event-meta .bi {
+  color: var(--pa-gold);
+  font-size: 1.25rem;
+}
+
+/* ---------- Destaques do dia ---------- */
+.highlight-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--pa-white);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 0.75rem 2rem rgba(15, 35, 80, 0.12);
+  text-align: center;
+}
+
+.highlight-card__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.highlight-card__icon {
+  position: relative;
+  margin: -1.75rem auto 0;
+}
+
+.highlight-card__body {
+  padding: 1rem 1.5rem 1.75rem;
+}
+
+.highlight-card h3 {
+  font-size: 1.45rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Programação ---------- */
+.agenda {
+  list-style: none;
+  counter-reset: agenda;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem 2rem;
+}
+
+@media (min-width: 768px) {
+  .agenda {
+    grid-auto-flow: column;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(4, auto);
+  }
+}
+
+.agenda li {
+  counter-increment: agenda;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--pa-white);
+  border-radius: 0.75rem;
+  border-left: 4px solid var(--pa-gold);
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--pa-navy);
+}
+
+.agenda li::before {
+  content: counter(agenda);
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--pa-navy);
+  color: var(--pa-gold);
+  font-family: var(--pa-font-title);
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 2.5rem;
+  text-align: center;
+}
+
+/* ---------- Data e local ---------- */
+.event-info {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.event-info li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 1.25rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(232, 180, 35, 0.35);
+  border-radius: 1rem;
+  font-family: var(--pa-font-title);
+  font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.6rem);
+  font-weight: 700;
+  color: var(--pa-white);
+  line-height: 1.2;
+}
+
+.event-info__label {
+  display: block;
+  font-family: var(--pa-font-body);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--pa-gold);
+  margin-bottom: 0.15rem;
+}
+
+.card-icon--gold {
+  background: var(--pa-gold);
+  color: var(--pa-navy);
+  box-shadow: 0 0 0 4px rgba(232, 180, 35, 0.25);
+}
+
+/* ---------- Para empresas: como confirmar ---------- */
+.event-confirm {
+  background: var(--pa-gray);
+  border-radius: 1rem;
+  border-top: 4px solid var(--pa-gold);
+  padding: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+}
+
+.event-confirm h3 {
+  margin-bottom: 1.25rem;
+}
+
+.steps--compact li {
+  padding: 0 0 1.25rem 3.5rem;
+  min-height: 2.5rem;
+}
+
+.steps--compact li::before {
+  width: 2.5rem;
+  height: 2.5rem;
+  font-size: 1.4rem;
+  line-height: 2.5rem;
+}
+
+.steps--compact li::after {
+  left: 1.15rem;
+  top: 2.5rem;
+}
+
+.steps--compact li:last-child {
+  padding-bottom: 1.75rem;
+}
+
+/* ---------- Chamada final ---------- */
+.event-final {
+  background:
+    radial-gradient(ellipse at top, rgba(232, 180, 35, 0.18), transparent 60%),
+    var(--pa-navy);
+}
+
+.event-final h2 {
+  font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem);
+  text-transform: uppercase;
+}
+
+/* Cartões empilhados na seção "Para empresas" (o .pa-card do site usa height: 100%) */
+.event-card {
+  height: auto;
+}
+
+/* Foto do Mestre Eddy: no celular a foto é cortada na altura; manter o rosto visível */
+#mestre-eddy .sensei-feature__photo {
+  object-position: center top;
+}

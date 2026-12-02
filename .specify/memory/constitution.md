@@ -1,6 +1,7 @@
 <!--
 Sync Impact Report
-- Versão: 1.1.0 → 1.2.0 — Restrições técnicas: fontes servidas pelo próprio site (antes Google Fonts)
+- Versão: 1.2.0 → 1.2.1 — Princípio II: exceção para páginas de envio controlado (noindex, fora do sitemap)
+- Anterior: 1.1.0 → 1.2.0 — Restrições técnicas: fontes servidas pelo próprio site (antes Google Fonts)
 - Anterior: 1.0.0 → 1.1.0 — Restrições técnicas: Bootstrap servido pelo próprio site (antes CDN) e fontes sem bloquear a renderização
 - Anterior: (template) → 1.0.0 — primeira ratificação
 - Princípios definidos: I. Simplicidade; II. Três idiomas sempre juntos; III. Acessibilidade e mobile-first;
@@ -25,7 +26,7 @@ O site é HTML + CSS + Bootstrap, publicado como arquivos estáticos, **sem etap
 
 ### II. Três idiomas sempre juntos (NÃO NEGOCIÁVEL)
 
-O site existe em português (`site/index.html`, fonte), inglês (`site/en/`) e espanhol da América Latina (`site/es/`). Toda alteração de conteúdo ou estrutura MUST ser aplicada nas três versões **no mesmo PR**, seguindo o glossário do AGENTS.md. Páginas novas MUST nascer nos três idiomas, com `hreflang` e entrada no `sitemap.xml`. O `check-i18n.py` MUST passar.
+O site existe em português (`site/index.html`, fonte), inglês (`site/en/`) e espanhol da América Latina (`site/es/`). Toda alteração de conteúdo ou estrutura MUST ser aplicada nas três versões **no mesmo PR**, seguindo o glossário do AGENTS.md. Páginas novas MUST nascer nos três idiomas, com `hreflang` e entrada no `sitemap.xml`. Exceção: páginas de **envio controlado** (ex.: `/despedida-2026/`) nascem nos três idiomas, mas ficam com `noindex`, fora do `sitemap.xml` e sem link no site principal. O `check-i18n.py` MUST passar.
 
 *Por quê*: uma versão desatualizada passa informação errada a apoiadores e parceiros de fora do Brasil.
 
@@ -78,4 +79,4 @@ Só a pasta `site/` vai ao ar. Toda mudança passa por branch `NNN-descricao` e 
 
 Esta constituição prevalece sobre outras práticas do repositório. O "Constitution Check" de cada plano MUST verificar os princípios acima; violações só com justificativa no Complexity Tracking. Emendas são feitas por PR que altere este arquivo, com nova versão semântica (MAJOR: remove ou redefine princípio; MINOR: novo princípio ou seção; PATCH: redação) e atualização do Sync Impact Report.
 
-**Version**: 1.2.0 | **Ratified**: 2026-11-30 | **Last Amended**: 2026-11-30
+**Version**: 1.2.1 | **Ratified**: 2026-11-30 | **Last Amended**: 2026-11-30

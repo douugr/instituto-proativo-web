@@ -1,0 +1,54 @@
+# Feature 010: Landing page da Despedida de Ano 2026
+
+**Branch**: `010-despedida-2026` | **Criada**: 2026-12-02 | **Status**: em implementação
+
+**Base**: proposta de apoio "Despedida de Ano 2026" (PDF enviado pelo usuário, feita para a Coletto 3R Volkswagen) e um mockup visual de referência. As fotos vêm do próprio site e do PDF. O mockup usa pessoas e um mapa ilustrativos, que **não** são usados.
+
+## Objetivo
+
+Ter uma página para convidar pessoas para o evento de fim de ano do instituto (domingo, 13/12/2026, Chácara Vovô Codé, Ourinhos/SP). Ela também precisa apresentar a empresas a possibilidade de apoiar o evento.
+
+## Decisões do usuário (2026-12-02)
+
+| Tema | Decisão |
+|---|---|
+| Idiomas | PT, EN e ES, seguindo a regra do site (constituição, princípio II) |
+| Público | Os dois: convite à comunidade e às famílias (confirmar presença) **e** seção para empresas apoiadoras ("Quero apoiar") |
+| Valor da cota | **Não aparece.** A FR-019 continua valendo; valor e contrapartidas são tratados na conversa e na proposta |
+| Divulgação | **Envio controlado**: sem link no site principal, fora do `sitemap.xml` e com `noindex` (não aparece em buscadores) |
+
+## Requisitos
+
+- **FR-01** A página fica em `/despedida-2026/`, com `/en/despedida-2026/` e `/es/despedida-2026/`, e tem seletor de idioma e `hreflang` entre as três.
+- **FR-02** `<meta name="robots" content="noindex, nofollow">`. A página fica fora do `sitemap.xml` e o site principal não tem link para ela.
+- **FR-03** Pré-visualização ao compartilhar no WhatsApp (Open Graph: título, descrição e foto). É o principal meio de divulgação.
+- **FR-04** Conteúdo, tirado da proposta e escrito para o público em geral:
+  - abertura com data e local;
+  - os três destaques do dia (seminário, graduação, confraternização);
+  - o convite;
+  - o Mestre Eddy North;
+  - a programação em 8 etapas;
+  - data, local e horário;
+  - seção para empresas: o que a empresa vive e recebe, formato da participação (até 10 colaboradores, priorizando as colaboradoras), planos para 2027 e parceria fixa, e como confirmar;
+  - números do instituto;
+  - chamada final.
+- **FR-05** Os botões levam ao WhatsApp do instituto (+55 14 99681-6005) com uma mensagem pronta diferente para cada caso: confirmar presença ou apoiar como empresa.
+- **FR-06** O endereço exato não é publicado. A página informa que local e trajeto são enviados na confirmação pelo WhatsApp, como diz a proposta ("o local e o horário detalhado seguem junto com a confirmação").
+- **FR-07** Nenhum valor nem nível de cota (FR-019 da feature 001). A palavra "cota" só aparece no texto genérico do passo de confirmação.
+- **FR-08** Mesmos padrões do site: Bootstrap e fontes locais, ícones SVG embutidos, fotos `.webp`/`.jpg` responsivas, WCAG 2.1 AA, funcionamento sem JavaScript e GoatCounter com eventos `despedida-*` (com sufixo `-en`/`-es` nas traduções).
+- **FR-09** O `check-i18n.py` passa a conferir também as três versões desta página.
+
+## Fora do escopo
+
+- Mapa ou endereço público.
+- Formulário de inscrição: a confirmação é pelo WhatsApp, sem coleta de dados no site (LGPD).
+- Link no site principal.
+
+## Tarefas
+
+- [X] T01 Levantar conteúdo (PDF) e fotos (site + PDF)
+- [X] T02 Página PT (`site/despedida-2026/index.html`) + estilos específicos
+- [X] T03 Versões EN e ES
+- [X] T04 `check-i18n.py` cobrindo a página
+- [ ] T05 Verificar no celular e no desktop (Playwright), check-i18n, cotas; abrir PR
+- [ ] T06 Depois do merge: conferir a pré-visualização do link no WhatsApp
