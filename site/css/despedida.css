@@ -181,3 +181,17 @@
 .event-footer {
   padding: 2.5rem 0 calc(2rem + 64px);
 }
+
+/* ---------- Participar do seminário (logo abaixo do PIX) ---------- */
+.join-card {
+  margin-top: 1.25rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 2px dashed rgba(15, 35, 80, 0.25);
+  text-align: center;
+}
+
+.join-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}

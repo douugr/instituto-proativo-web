@@ -74,3 +74,12 @@ O feedback da equipe pediu três coisas. Primeiro, tirar o título "Existem cria
 **Saíram da página:** o texto do convite, a biografia do Mestre Eddy, a programação em 8 etapas, a seção longa para empresas (virou uma linha, "Quer recibo de doação ou apoiar como empresa?", que leva ao WhatsApp) e os números do instituto. Também saíram o menu do cabeçalho e o Bootstrap JS, que não são mais necessários. Os arquivos `eddy-north` e `aulao-represa` foram removidos.
 
 A FR-07 continua valendo: nenhum valor nem nível de cota. A doação por PIX é livre.
+
+## Revisão 2: doação não é inscrição (2026-12-02)
+
+Problema apontado pela equipe: com "PIX de qualquer valor", alguém podia entender que doar R$ 20 dá direito a participar do seminário. A participação é cobrada por pessoa ou por grupo de colaboradores, e esses valores são combinados em conversa, fora do site (FR-019).
+
+- O texto do PIX deixa claro que a doação ajuda a realizar o evento e "é um apoio, não uma inscrição".
+- Logo abaixo do PIX entra o bloco "Quer participar do seminário?", que explica que a participação (individual ou com a equipe da empresa) é combinada direto com o instituto e leva ao WhatsApp.
+- O botão principal passa de "Confirmar presença" para **"Quero participar"**, com a mensagem pronta "Como funciona?". A linha do WhatsApp abaixo do PIX fica só para pedir o recibo de doação.
+- Eventos do GoatCounter: `despedida-participar-*` e `despedida-recibo-whatsapp`.
