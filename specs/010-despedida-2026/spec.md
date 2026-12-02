@@ -1,6 +1,6 @@
 # Feature 010: Landing page da Despedida de Ano 2026
 
-**Branch**: `010-despedida-2026` | **Criada**: 2026-12-02 | **Status**: em implementação
+**Branch**: `010-despedida-2026` | **Criada**: 2026-12-02 | **Status**: publicada; revisada em 2026-12-02 (versão enxuta, ver abaixo)
 
 **Base**: proposta de apoio "Despedida de Ano 2026" (PDF enviado pelo usuário, feita para a Coletto 3R Volkswagen) e um mockup visual de referência. As fotos vêm do próprio site e do PDF. O mockup usa pessoas e um mapa ilustrativos, que **não** são usados.
 
@@ -52,3 +52,25 @@ Ter uma página para convidar pessoas para o evento de fim de ano do instituto (
 - [X] T04 `check-i18n.py` cobrindo a página
 - [ ] T05 Verificar no celular e no desktop (Playwright), check-i18n, cotas; abrir PR
 - [ ] T06 Depois do merge: conferir a pré-visualização do link no WhatsApp
+
+## Revisão 1: versão enxuta (feedback da equipe, 2026-12-02)
+
+O feedback da equipe pediu três coisas. Primeiro, tirar o título "Existem crianças que só precisam de uma oportunidade", que soava como vitimismo, e falar do que o instituto **fez** no ano. Segundo, deixar a página bem mais curta, porque ninguém rola o celular para ler. Terceiro, mostrar só o essencial: o que é, quando, onde e um caminho direto para confirmar presença e para o PIX.
+
+| Tema | Decisão |
+|---|---|
+| Título | "Em 2026, o Instituto Pró-Ativo transformou a vida de mais de 100 crianças em Ourinhos." |
+| Nome do evento | Despedida Pró-Ativo 2026 |
+| PIX | Chave CNPJ 69.425.620/0001-79, para **qualquer pessoa doar qualquer valor**; botão "Copiar chave PIX" (copia só os dígitos) |
+| Endereço | Estrada Vicinal, Ourinhos/SP, CEP 19908-200 + botão para o link do Google Maps enviado pelo usuário (substitui a FR-06) |
+
+**Estrutura nova:**
+1. Abertura: título, data, horário, local, "Confirmar presença" e "Apoiar com PIX".
+2. O que vai rolar: 3 linhas.
+3. Apoie com PIX.
+4. Como chegar: endereço, Google Maps e o mapa.
+5. Rodapé com link para o site.
+
+**Saíram da página:** o texto do convite, a biografia do Mestre Eddy, a programação em 8 etapas, a seção longa para empresas (virou uma linha, "Quer recibo de doação ou apoiar como empresa?", que leva ao WhatsApp) e os números do instituto. Também saíram o menu do cabeçalho e o Bootstrap JS, que não são mais necessários. Os arquivos `eddy-north` e `aulao-represa` foram removidos.
+
+A FR-07 continua valendo: nenhum valor nem nível de cota. A doação por PIX é livre.
