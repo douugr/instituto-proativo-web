@@ -83,3 +83,12 @@ Problema apontado pela equipe: com "PIX de qualquer valor", alguém podia entend
 - Logo abaixo do PIX entra o bloco "Quer participar do seminário?", que explica que a participação (individual ou com a equipe da empresa) é combinada direto com o instituto e leva ao WhatsApp.
 - O botão principal passa de "Confirmar presença" para **"Quero participar"**, com a mensagem pronta "Como funciona?". A linha do WhatsApp abaixo do PIX fica só para pedir o recibo de doação.
 - Eventos do GoatCounter: `despedida-participar-*` e `despedida-recibo-whatsapp`.
+
+## Revisão 3: apoio no fim da página, com tom acolhedor (2026-12-03)
+
+A equipe achou o texto da revisão 2 ("A doação é um apoio, não uma inscrição") ríspido demais: ele poderia afastar doadores. A separação entre doar e participar passa a ser feita pela **estrutura da página**:
+
+- **Topo**: "Quero participar" e "Como chegar". O botão de PIX sai do topo, e o texto de apoio "Venha celebrar esse ano com a gente!" não fala mais em apoio.
+- **"Quer participar do seminário?"**: fica junto de "O que vai rolar", ou seja, junto do evento.
+- **Ordem**: Abertura → O que vai rolar (+ participar) → Como chegar → **Apoie o Instituto**, no fim e com fundo próprio, como um espaço separado do evento.
+- **Texto do apoio**: "Faça parte dessa história. Mesmo que você não possa estar com a gente no dia 13, pode ajudar a fechar 2026 com chave de ouro e a manter o projeto de pé em 2027. Toda doação, de qualquer valor, faz diferença na vida das nossas crianças."

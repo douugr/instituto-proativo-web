@@ -195,3 +195,18 @@
   font-size: 1.4rem;
   margin-bottom: 0.5rem;
 }
+
+/* ---------- Apoie o Instituto (fim da página, espaço separado do evento) ---------- */
+.event-support {
+  background:
+    radial-gradient(ellipse at top, rgba(232, 180, 35, 0.2), transparent 65%),
+    var(--pa-navy);
+}
+
+.event-support .pix-card .eyebrow {
+  color: var(--pa-gold-dark);
+}
+
+.event-support + .event-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
