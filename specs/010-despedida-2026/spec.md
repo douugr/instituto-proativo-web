@@ -91,4 +91,4 @@ A equipe achou o texto da revisão 2 ("A doação é um apoio, não uma inscriç
 - **Topo**: "Quero participar" e "Como chegar". O botão de PIX sai do topo, e o texto de apoio "Venha celebrar esse ano com a gente!" não fala mais em apoio.
 - **"Quer participar do seminário?"**: fica junto de "O que vai rolar", ou seja, junto do evento.
 - **Ordem**: Abertura → O que vai rolar (+ participar) → Como chegar → **Apoie o Instituto**, no fim e com fundo próprio, como um espaço separado do evento.
-- **Texto do apoio**: "Faça parte dessa história. Mesmo que você não possa estar com a gente no dia 13, pode ajudar a fechar 2026 com chave de ouro e a manter o projeto de pé em 2027. Toda doação, de qualquer valor, faz diferença na vida das nossas crianças."
+- **Texto do apoio**: "Faça parte dessa história. Mesmo que você não possa estar com a gente no dia 13, pode ajudar a fechar 2026 em grande estilo e a manter o projeto de pé em 2027. Toda doação, de qualquer valor, faz diferença na vida das nossas crianças."
