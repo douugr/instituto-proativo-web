@@ -181,3 +181,32 @@
 .event-footer {
   padding: 2.5rem 0 calc(2rem + 64px);
 }
+
+/* ---------- Participar do seminário (logo abaixo do PIX) ---------- */
+.join-card {
+  margin-top: 1.25rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 2px dashed rgba(15, 35, 80, 0.25);
+  text-align: center;
+}
+
+.join-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Apoie o Instituto (fim da página, espaço separado do evento) ---------- */
+.event-support {
+  background:
+    radial-gradient(ellipse at top, rgba(232, 180, 35, 0.2), transparent 65%),
+    var(--pa-navy);
+}
+
+.event-support .pix-card .eyebrow {
+  color: var(--pa-gold-dark);
+}
+
+.event-support + .event-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
