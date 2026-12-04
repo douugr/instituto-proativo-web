@@ -26,6 +26,11 @@ GROUPS = {
         "en": (ROOT / "en" / "despedida-2026" / "index.html", "en", "../../"),
         "es": (ROOT / "es" / "despedida-2026" / "index.html", "es-419", "../../"),
     },
+    "convite-2026": {
+        "pt": (ROOT / "convite-2026" / "index.html", "pt-BR", "../"),
+        "en": (ROOT / "en" / "convite-2026" / "index.html", "en", "../../"),
+        "es": (ROOT / "es" / "convite-2026" / "index.html", "es-419", "../../"),
+    },
 }
 
 errors = []

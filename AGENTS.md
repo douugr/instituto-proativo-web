@@ -25,7 +25,7 @@ O CI roda `python3 .github/scripts/check-i18n.py`, que falha se as três página
 - `<link rel="canonical">` e `og:url` apontam para a URL do próprio idioma; o bloco de `hreflang` é igual nas três páginas; `og:locale` é `pt_BR`, `en_US` ou `es_LA`.
 - Seletor de idioma: `<details class="lang-switch">` dentro do menu, com `aria-current="page"` no idioma atual. Funciona sem JavaScript (o `js/main.js` só o fecha ao clicar fora ou apertar Esc).
 - Página nova no futuro (ex.: `/transparencia/`)? Criar também `/en/transparencia/` e `/es/transparencia/`, com `hreflang`, incluir no `sitemap.xml` e acrescentar o trio em `GROUPS` no `check-i18n.py`.
-- **Páginas de envio controlado** (hoje: `/despedida-2026/`, a landing da Despedida de Ano 2026): também nos três idiomas e no `check-i18n.py`, mas com `<meta name="robots" content="noindex, nofollow">`, **fora** do `sitemap.xml` e **sem link** no site principal. O link é divulgado só por quem o instituto escolher (ver `specs/010-despedida-2026/spec.md`).
+- **Páginas de envio controlado** (hoje: `/despedida-2026/`, a landing da Despedida Pró-Ativo 2026 com o PIX de apoio, e `/convite-2026/`, a versão de convite, sem PIX): também nos três idiomas e no `check-i18n.py`, mas com `<meta name="robots" content="noindex, nofollow">`, **fora** do `sitemap.xml` e **sem link** no site principal. O link é divulgado só por quem o instituto escolher (ver `specs/010-despedida-2026/spec.md`).
 
 ### Glossário e decisões de tradução
 
