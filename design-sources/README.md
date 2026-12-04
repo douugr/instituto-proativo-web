@@ -50,6 +50,7 @@ Fonte: **Proposta** = `Proposta_Apoio_IPA_Despedida_2026.pdf` (proposta de apoio
 |------|--------|-----|
 | `despedida-hero` | Derivada de `turma-represa` (bordas brancas cortadas; WebP q60 / JPEG q70, fica sob a camada azul) | Fundo da abertura |
 | `mapa-chacara` | Captura do Google Maps (satélite) com o trajeto, enviada pelo usuário em 2026-12-02; ampliada 2×, com contraste ajustado e rótulos novos ("Av. Com. José Zillo · Injex · Sergan" e "Chácara Vovô Codé"), sem palavras de idioma | Seção "Data e local" (crédito "Google Maps" na legenda) |
+| `og-convite-2026-pt/en/es` | Mesma montagem da `og-despedida-2026`, com "Você está convidado" + "Despedida Pró-Ativo 2026", data, horário e local | Pré-visualização do link de `/convite-2026/` |
 | `og-despedida-2026-pt/en/es` | Montagem 1200×630: `turma-represa` + brasão + texto em Barlow ("Em 2026, transformamos a vida de mais de 100 crianças"), um por idioma | Pré-visualização do link (WhatsApp/redes) |
 
 O mockup visual enviado junto com a proposta serviu só de referência de estrutura: as pessoas e o mapa dele são ilustrativos e **não** foram usados.

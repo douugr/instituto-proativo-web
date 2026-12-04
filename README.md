@@ -11,7 +11,8 @@ site/                 # tudo o que vai ao ar (raiz do GitHub Pages)
   index.html          # a página em português, com todas as seções
   en/index.html       # versão em inglês
   es/index.html       # versão em espanhol (América Latina)
-  despedida-2026/     # landing da Despedida de Ano 2026 (+ en/despedida-2026/ e es/despedida-2026/);
+  despedida-2026/     # landing da Despedida Pró-Ativo 2026, com PIX (+ en/ e es/);
+  convite-2026/       # mesma página como convite, sem PIX nem participação paga (+ en/ e es/);
                       #   envio controlado: noindex, fora do sitemap, sem link no site principal
   css/styles.css      # identidade visual (cores, fontes, componentes)
   css/despedida.css   # estilos só da landing da Despedida de Ano 2026
